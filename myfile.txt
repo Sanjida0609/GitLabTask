@@ -1,2 +1,3 @@
 This is my GitLab task file.
 Learning how Git and GitHub work.
+File name corrected successfully
